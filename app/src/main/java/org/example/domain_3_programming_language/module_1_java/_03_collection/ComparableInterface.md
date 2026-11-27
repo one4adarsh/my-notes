@@ -1,13 +1,11 @@
 # _part_03_collection
 
 <!-- TOC -->
-
 * [_part_03_collection](#_part_03_collection)
-    * [Comparable Interface](#comparable-interface)
-        * [Subinterfaces](#subinterfaces)
-        * [Implementing Classes](#implementing-classes)
-        * [Methods](#methods)
-
+  * [Comparable Interface](#comparable-interface)
+    * [Subinterfaces](#subinterfaces)
+    * [Implementing Classes](#implementing-classes)
+    * [Methods](#methods)
 <!-- TOC -->
 
 ## Comparable Interface

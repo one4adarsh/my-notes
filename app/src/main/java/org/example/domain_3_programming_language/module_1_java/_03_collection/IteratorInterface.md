@@ -1,12 +1,12 @@
 # _part_03_collection
 
 <!-- TOC -->
-
-* [misc_03_collections_framework](#misc_03_collections_framework)
-    * [Interface Iterator<E>](#interface-iteratore)
-        * [Operations](#operations)
-
-<!-- TOC --> 
+* [_part_03_collection](#_part_03_collection)
+  * [Iterator Interface](#iterator-interface)
+    * [Subinterfaces](#subinterfaces)
+    * [Implementing Classes](#implementing-classes)
+    * [Operations](#operations)
+<!-- TOC -->
 
 ## Iterator Interface
 
